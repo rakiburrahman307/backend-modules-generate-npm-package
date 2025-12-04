@@ -1,0 +1,27 @@
+{
+  "name": "express-ts-gen",
+  "version": "1.0.0",
+  "description": "A CLI tool to generate full-featured Express/TypeScript/Mongoose modules.",
+  "main": "index.js",
+  "bin": {
+    "bd-gen": "./dist/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node dist/cli.js",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
